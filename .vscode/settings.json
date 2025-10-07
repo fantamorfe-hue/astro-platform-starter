@@ -4,7 +4,7 @@
     "editor.codeActionsOnSave": {
         "source.fixAll.eslint": "explicit"
     },
-    "[javascript]": {
+    "[javascript]": {hghg
         "editor.defaultFormatter": "esbenp.prettier-vscode"
     },
     "[yaml]": {
